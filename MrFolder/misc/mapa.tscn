@@ -5,25 +5,30 @@
 [ext_resource type="PackedScene" uid="uid://dochubr021wbp" path="res://MrFolder/misc/map_gen.tscn" id="2_7r4mk"]
 [ext_resource type="PackedScene" uid="uid://c02raf0rx5mof" path="res://MrFolder/entities/militia_dwarf.tscn" id="4_h778e"]
 [ext_resource type="PackedScene" uid="uid://cwqxna0xjdmje" path="res://MrFolder/entities/misc_dwarf.tscn" id="5_1xwmr"]
+[ext_resource type="PackedScene" uid="uid://8khvi2lh7lvq" path="res://MrFolder/entities/spider_big.tscn" id="6_1xwmr"]
 
 [node name="Mapa" type="Node2D" unique_id=865095355 node_paths=PackedStringArray("nodePlayer1", "nodePlayer2")]
-scale = Vector2(3, 3)
 script = ExtResource("1_a6dhy")
 nodePlayer1 = NodePath("TempPlayer1")
 nodePlayer2 = NodePath("TempPlayer2")
 
 [node name="MapGen" parent="." unique_id=674701365 instance=ExtResource("2_7r4mk")]
-varGenSteps = 15
-varMinRooms = 4
+varGenSteps = 5
+varMinRooms = 10
+varMaxRooms = 50
 varRoomChance = 1
 
-[node name="TempPlayer1" parent="." unique_id=2135245272 instance=ExtResource("2_3ejlp")]
+[node name="TempPlayer1" parent="." unique_id=2135245272 groups=["groupDwarves"] instance=ExtResource("2_3ejlp")]
 keyLeft = 65
 keyRight = 68
 keyUp = 87
 keyDown = 83
 
-[node name="TempPlayer2" parent="." unique_id=225796474 instance=ExtResource("2_3ejlp")]
+[node name="TempPlayer2" parent="." unique_id=225796474 groups=["groupDwarves"] instance=ExtResource("2_3ejlp")]
+keyLeft = 74
+keyRight = 76
+keyUp = 73
+keyDown = 75
 keyJump = 4194326
 
 [node name="MilitiaDwarf1" parent="." unique_id=732523442 node_paths=PackedStringArray("nodeTarget") instance=ExtResource("4_h778e")]
@@ -41,3 +46,6 @@ nodeTarget = NodePath("../MiscDwarf2")
 [node name="MiscDwarf2" parent="." unique_id=1675409985 node_paths=PackedStringArray("nodeTarget") instance=ExtResource("5_1xwmr")]
 position = Vector2(14.333333, 16)
 nodeTarget = NodePath("../TempPlayer2")
+
+[node name="spider_big" parent="." unique_id=1154496930 instance=ExtResource("6_1xwmr")]
+position = Vector2(-109.333336, 5.666668)

@@ -6,13 +6,13 @@ extends Node2D
 @onready var nodePlayer2 = nodeWorld.nodePlayer2
 
 
-@onready var nodeCam1 := $HBoxContainer/SubViewportContainer/SubViewport/Camera2D
-@onready var nodeCam2 := $HBoxContainer/SubViewportContainer2/SubViewport/Camera2D
+@export var nodeCam1 := Node
+@export var nodeCam2 := Node
 
 func _ready():
-	var varWorld = $HBoxContainer/SubViewportContainer/SubViewport.find_world_2d()
+	var varWorld = $Cams/SubViewportContainer/SubViewport.find_world_2d()
 	
-	$HBoxContainer/SubViewportContainer2/SubViewport.world_2d = varWorld
+	$Cams/SubViewportContainer2/SubViewport.world_2d = varWorld
 
 func funcMoveCam(cam, player):
 	cam.global_position.x -= (cam.global_position.x - player.nodeCamFocus.global_position.x) / 2

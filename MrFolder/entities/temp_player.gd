@@ -3,9 +3,10 @@ extends CharacterBody2D
 @onready var nodeCamFocus := $CamFocus
 var nodeCamFocusFocus = self
 
-var varSpeed = 300
+var varSpeed = 100
 var varFriction = .5
 
+var varDodgeSpeed = 1
 var varDodgeTimer = 0
 var varDodgeDuration = 5
 var varDodgeDirection = Vector2.ZERO
@@ -35,12 +36,12 @@ func _process(_delta):
 	velocity *= varFriction
 	
 	if Input.is_key_pressed(keyJump) and varDodgeTimer <= 0 and varDodgeDelay <= 0:
-		varDodgeDirection = velocity * 100
+		varDodgeDirection = velocity * varDodgeSpeed
 		varDodgeDirection.x = clamp(varDodgeDirection.x,-200,200)
 		varDodgeDirection.y = clamp(varDodgeDirection.y,-200,200)
 		varDodgeTimer = varDodgeDuration
 		varDodgeDelay = varDodgeTimer + 30
-		varInvulTimer = varDodgeDuration + 5
+		varInvulTimer = varDodgeDuration + 10
 	
 	if varDodgeTimer >= 0:
 		varDodgeTimer -= 1

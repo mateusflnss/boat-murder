@@ -1,13 +1,13 @@
 [gd_scene format=3 uid="uid://cwqxna0xjdmje"]
 
 [ext_resource type="Script" uid="uid://xjouese6fpxv" path="res://MrFolder/entities/misc_dwarf.gd" id="1_vuc2x"]
-[ext_resource type="Texture2D" uid="uid://dpe3po2047t40" path="res://MrFolder/1 img/MiscDwarf.png" id="2_gfe61"]
+[ext_resource type="Texture2D" uid="uid://dpe3po2047t40" path="res://MrFolder/1 img/entities/MiscDwarf.png" id="2_gfe61"]
 [ext_resource type="PackedScene" uid="uid://o6c3b81ke5ob" path="res://MrFolder/modules/mod_parent_depth.tscn" id="3_spt67"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
 radius = 4.0
 
-[node name="MiscDwarf" type="CharacterBody2D" unique_id=666294315]
+[node name="MiscDwarf" type="CharacterBody2D" unique_id=666294315 groups=["groupDwarves"]]
 z_as_relative = false
 collision_layer = 2
 script = ExtResource("1_vuc2x")

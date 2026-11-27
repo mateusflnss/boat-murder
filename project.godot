@@ -24,6 +24,10 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/vsync/vsync_mode=0
 
+[global_group]
+
+groupDwarves="toda entidade q é um anão, incluindo os players"
+
 [input]
 
 W={

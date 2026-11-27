@@ -2,6 +2,8 @@ extends Node2D
 
 var arrayRooms = []
 
+@onready var varRoomSize = 140
+
 @onready var nodeRay = $RayCast2D
 
 @export var varGenSteps = 3
@@ -25,7 +27,7 @@ func funcNewRoom(child, pos):
 	if get_child_count() < varMaxRooms + varStartingChildren:
 		if get_child_count() - varStartingChildren < varMinRooms or varRoomChance + Vector2.ZERO.distance_to(child.global_position / 3) * randf_range(0.025,0.05) >= randi_range(0,100):
 			nodeRay.global_position = child.global_position
-			nodeRay.target_position = pos/3
+			nodeRay.target_position = pos
 			
 			print(Vector2.ZERO.distance_to(child.global_position / 3) * randf_range(0.025,0.05))
 			
@@ -37,13 +39,13 @@ func funcNewRoom(child, pos):
 
 func funcSpreadRoom(child):
 	if randi() or get_child_count() < varMinRooms + varStartingChildren:
-		funcNewRoom(child, Vector2(420,0))
+		funcNewRoom(child, Vector2(varRoomSize,0))
 	if randi() or get_child_count() < varMinRooms + varStartingChildren:
-		funcNewRoom(child, Vector2(-420,0))
+		funcNewRoom(child, Vector2(-varRoomSize,0))
 	if randi() or get_child_count() < varMinRooms + varStartingChildren:
-		funcNewRoom(child, Vector2(0,420))
+		funcNewRoom(child, Vector2(0,varRoomSize))
 	if randi() or get_child_count() < varMinRooms + varStartingChildren:
-		funcNewRoom(child, Vector2(0,-420))
+		funcNewRoom(child, Vector2(0,-varRoomSize))
 
 func funcGenRooms(size):
 	#GERAR OS TILES
