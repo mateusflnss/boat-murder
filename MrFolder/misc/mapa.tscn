@@ -5,7 +5,6 @@
 [ext_resource type="PackedScene" uid="uid://dochubr021wbp" path="res://MrFolder/misc/map_gen.tscn" id="2_7r4mk"]
 [ext_resource type="PackedScene" uid="uid://c02raf0rx5mof" path="res://MrFolder/entities/militia_dwarf.tscn" id="4_h778e"]
 [ext_resource type="PackedScene" uid="uid://cwqxna0xjdmje" path="res://MrFolder/entities/misc_dwarf.tscn" id="5_1xwmr"]
-[ext_resource type="PackedScene" uid="uid://8khvi2lh7lvq" path="res://MrFolder/entities/spider_big.tscn" id="6_1xwmr"]
 
 [node name="Mapa" type="Node2D" unique_id=865095355 node_paths=PackedStringArray("nodePlayer1", "nodePlayer2")]
 script = ExtResource("1_a6dhy")
@@ -46,6 +45,3 @@ nodeTarget = NodePath("../MiscDwarf2")
 [node name="MiscDwarf2" parent="." unique_id=1675409985 node_paths=PackedStringArray("nodeTarget") instance=ExtResource("5_1xwmr")]
 position = Vector2(14.333333, 16)
 nodeTarget = NodePath("../TempPlayer2")
-
-[node name="spider_big" parent="." unique_id=1154496930 instance=ExtResource("6_1xwmr")]
-position = Vector2(-109.333336, 5.666668)
