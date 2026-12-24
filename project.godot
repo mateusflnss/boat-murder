@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="boat murderer"
-run/main_scene="uid://dex27y65t0vhf"
+run/main_scene="uid://c52freba41rv6"
 config/features=PackedStringArray("4.8", "Forward Plus")
 run/max_fps=60
 config/icon="res://icon.svg"
@@ -20,8 +20,7 @@ config/icon="res://icon.svg"
 
 window/size/viewport_width=800
 window/size/viewport_height=400
-window/stretch/mode="canvas_items"
-window/stretch/aspect="expand"
+window/stretch/mode="viewport"
 window/vsync/vsync_mode=0
 
 [global_group]

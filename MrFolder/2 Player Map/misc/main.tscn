@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://c52freba41rv6"]
+
+[ext_resource type="Script" uid="uid://dot06g6urtyj" path="res://MrFolder/2 Player Map/misc/main.gd" id="1_43nd3"]
+[ext_resource type="PackedScene" uid="uid://cfyh6axsfwieq" path="res://MrFolder/2 Player Map/misc/mapa.tscn" id="3_43nd3"]
+[ext_resource type="Texture2D" uid="uid://lx3vx16tk8fs" path="res://MrFolder/2 Player Map/img/hud/UiCamBorder.png" id="3_o7olr"]
+
+[node name="Main" type="Node2D" unique_id=760891971 node_paths=PackedStringArray("nodeCam1", "nodeCam2")]
+texture_filter = 1
+script = ExtResource("1_43nd3")
+nodeCam1 = NodePath("HBoxContainer/SubViewportContainer/SubViewport/PlayerCamera1")
+nodeCam2 = NodePath("HBoxContainer/SubViewportContainer2/SubViewport/PlayerCamera2")
+
+[node name="UI" type="Control" parent="." unique_id=910137502]
+top_level = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="UiCamBorder" type="Sprite2D" parent="UI" unique_id=1006626636]
+position = Vector2(200, 200)
+texture = ExtResource("3_o7olr")
+
+[node name="UiCamBorder2" type="Sprite2D" parent="UI" unique_id=561198459]
+position = Vector2(600, 200)
+texture = ExtResource("3_o7olr")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=989197454]
+offset_right = 800.0
+offset_bottom = 512.0
+
+[node name="SubViewportContainer" type="SubViewportContainer" parent="HBoxContainer" unique_id=1795355270]
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer" unique_id=890042497]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(400, 400)
+render_target_update_mode = 4
+
+[node name="PlayerCamera1" type="Camera2D" parent="HBoxContainer/SubViewportContainer/SubViewport" unique_id=402613096]
+zoom = Vector2(2, 2)
+
+[node name="Mapa" parent="HBoxContainer/SubViewportContainer/SubViewport" unique_id=865095355 instance=ExtResource("3_43nd3")]
+
+[node name="SubViewportContainer2" type="SubViewportContainer" parent="HBoxContainer" unique_id=36182022]
+layout_mode = 2
+
+[node name="SubViewport" type="SubViewport" parent="HBoxContainer/SubViewportContainer2" unique_id=1698925717]
+handle_input_locally = false
+canvas_item_default_texture_filter = 0
+size = Vector2i(400, 400)
+render_target_update_mode = 4
+
+[node name="PlayerCamera2" type="Camera2D" parent="HBoxContainer/SubViewportContainer2/SubViewport" unique_id=330752842]
+zoom = Vector2(2, 2)

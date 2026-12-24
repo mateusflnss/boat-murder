@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://dju7jfl6cykwt"]
 
-[ext_resource type="Script" uid="uid://by28aw01ks40j" path="res://MrFolder/entities/temp_player.gd" id="1_26qv0"]
-[ext_resource type="Texture2D" uid="uid://dbw6tv06ddco7" path="res://MrFolder/1 img/entities/PlayerDwarf.png" id="2_lfvjy"]
-[ext_resource type="PackedScene" uid="uid://o6c3b81ke5ob" path="res://MrFolder/modules/mod_parent_depth.tscn" id="3_icmav"]
+[ext_resource type="Script" uid="uid://by28aw01ks40j" path="res://MrFolder/2 Player Map/entities/temp_player.gd" id="1_26qv0"]
+[ext_resource type="Texture2D" uid="uid://dbw6tv06ddco7" path="res://MrFolder/2 Player Map/img/entities/PlayerDwarf.png" id="2_lfvjy"]
+[ext_resource type="PackedScene" uid="uid://o6c3b81ke5ob" path="res://MrFolder/2 Player Map/modules/mod_parent_depth.tscn" id="3_icmav"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_yf5fn"]
 radius = 3.0

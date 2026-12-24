@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cf2une8103k0r"
-path="res://.godot/imported/MilitiaDwarf.png-ea414baf8e3ff42d885b237dc6660991.ctex"
+uid="uid://lx3vx16tk8fs"
+path="res://.godot/imported/UiCamBorder.png-d7f46931639feae613ac670235f23140.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://MrFolder/1 img/entities/MilitiaDwarf.png"
-dest_files=["res://.godot/imported/MilitiaDwarf.png-ea414baf8e3ff42d885b237dc6660991.ctex"]
+source_file="res://MrFolder/2 Player Map/img/hud/UiCamBorder.png"
+dest_files=["res://.godot/imported/UiCamBorder.png-d7f46931639feae613ac670235f23140.ctex"]
 
 [params]
 
