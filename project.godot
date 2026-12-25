@@ -145,6 +145,9 @@ Jump={
 
 [layer_names]
 
+3d_render/layer_1="ALL"
+3d_render/layer_2="STATIC"
+3d_render/layer_3="ENTITIES"
 2d_physics/layer_1="STATIC"
 2d_navigation/layer_1="FLOORNAV"
 3d_physics/layer_1="STATIC"

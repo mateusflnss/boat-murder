@@ -9,25 +9,24 @@ height = 1.5
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_qfnt3"]
 radius = 0.4
 height = 1.5
-radial_segments = 6
-rings = 6
+radial_segments = 8
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1dkm"]
 resource_local_to_scene = true
 albedo_color = Color(0, 0.34492156, 0.5957707, 1)
 
 [sub_resource type="SphereMesh" id="SphereMesh_c1dkm"]
-radius = 0.45
+radius = 0.42
 height = 0.4
 radial_segments = 8
-rings = 4
+rings = 8
 is_hemisphere = true
 
 [sub_resource type="SphereMesh" id="SphereMesh_6ydka"]
 radius = 0.4
-height = 0.75
-radial_segments = 4
-rings = 4
+height = 0.6
+radial_segments = 8
+rings = 8
 is_hemisphere = true
 
 [sub_resource type="Gradient" id="Gradient_c1dkm"]
@@ -46,11 +45,11 @@ metadata/_snap_enabled = true
 script = ExtResource("1_c1dkm")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1454068377]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8030187, 0)
 shape = SubResource("CapsuleShape3D_7ac6e")
 
 [node name="body" type="MeshInstance3D" parent="." unique_id=1288077859]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8030187, 0)
 mesh = SubResource("CapsuleMesh_qfnt3")
 
 [node name="hat" type="MeshInstance3D" parent="body" unique_id=1306614539]
@@ -76,6 +75,6 @@ texture_filter = 0
 texture = SubResource("GradientTexture2D_peng0")
 
 [node name="View" type="RemoteTransform3D" parent="." unique_id=1657272449]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2030187, 0)
 
 [node name="Camera3D" type="Camera3D" parent="View" unique_id=1039754733]
