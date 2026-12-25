@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://djustk1m8l5m2"
-path.s3tc="res://.godot/imported/Untitled.png-62b26bdc290e274a87feb9a4eedff4f4.s3tc.ctex"
+uid="uid://bvokavmmm5cau"
+path.s3tc="res://.godot/imported/pele.png-c46cc4a93920058f5a0443d87ff5354c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ generator_parameters={}
 
 [deps]
 
-source_file="res://trabalho em equipe/textures/Untitled.png"
-dest_files=["res://.godot/imported/Untitled.png-62b26bdc290e274a87feb9a4eedff4f4.s3tc.ctex"]
+source_file="res://trabalho em equipe/melao e aboborea cetros/textures/pele.png"
+dest_files=["res://.godot/imported/pele.png-c46cc4a93920058f5a0443d87ff5354c.s3tc.ctex"]
 
 [params]
 

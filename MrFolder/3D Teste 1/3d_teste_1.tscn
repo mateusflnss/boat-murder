@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://8vxyxkovxu60"]
+
+[ext_resource type="PackedScene" uid="uid://dhnvofmov7thk" path="res://MrFolder/3D Teste 1/world.tscn" id="1_7ac6e"]
+[ext_resource type="Script" uid="uid://da4wqww384kvq" path="res://MrFolder/3D Teste 1/3d_teste_1.gd" id="1_qfnt3"]
+[ext_resource type="Texture2D" uid="uid://lx3vx16tk8fs" path="res://MrFolder/2 Player Map/img/hud/UiCamBorder.png" id="3_peng0"]
+
+[node name="3D Teste 1" type="Node3D" unique_id=1858310347]
+script = ExtResource("1_qfnt3")
+
+[node name="Control" type="Control" parent="." unique_id=484516199]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="SubViewportContainer1" type="SubViewportContainer" parent="Control" unique_id=1525774453]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+
+[node name="SubViewport" type="SubViewport" parent="Control/SubViewportContainer1" unique_id=572682199]
+handle_input_locally = false
+snap_2d_transforms_to_pixel = true
+snap_2d_vertices_to_pixel = true
+scaling_3d_mode = 5
+anisotropic_filtering_level = 0
+canvas_item_default_texture_filter = 0
+size = Vector2i(400, 400)
+render_target_update_mode = 4
+
+[node name="World" parent="Control/SubViewportContainer1/SubViewport" unique_id=1270294129 instance=ExtResource("1_7ac6e")]
+
+[node name="Camera3D1" type="Camera3D" parent="Control/SubViewportContainer1/SubViewport" unique_id=802472806]
+
+[node name="SubViewportContainer2" type="SubViewportContainer" parent="Control" unique_id=1282859488]
+layout_mode = 0
+offset_left = 400.0
+offset_right = 912.0
+offset_bottom = 512.0
+
+[node name="SubViewport" type="SubViewport" parent="Control/SubViewportContainer2" unique_id=563513468]
+handle_input_locally = false
+snap_2d_transforms_to_pixel = true
+snap_2d_vertices_to_pixel = true
+scaling_3d_mode = 5
+anisotropic_filtering_level = 0
+canvas_item_default_texture_filter = 0
+size = Vector2i(400, 400)
+render_target_update_mode = 4
+
+[node name="Camera3D2" type="Camera3D" parent="Control/SubViewportContainer2/SubViewport" unique_id=2082465686]
+
+[node name="CamBorder" type="Sprite2D" parent="Control" unique_id=1502603121]
+position = Vector2(200, 200)
+texture = ExtResource("3_peng0")
+
+[node name="CamBorder2" type="Sprite2D" parent="Control" unique_id=1123465739]
+position = Vector2(600, 200)
+texture = ExtResource("3_peng0")

@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bvwr5et8au01l"
-path.s3tc="res://.godot/imported/texturaVelho.png-01e93c169d63a50c24bc43cb249db32f.s3tc.ctex"
+path.s3tc="res://.godot/imported/texturaVelho.png-b84f5ce910283054524b95f6634f98f1.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://trabalho em equipe/texturaVelho.png"
-dest_files=["res://.godot/imported/texturaVelho.png-01e93c169d63a50c24bc43cb249db32f.s3tc.ctex"]
+source_file="res://trabalho em equipe/idoso e catota/texturaVelho.png"
+dest_files=["res://.godot/imported/texturaVelho.png-b84f5ce910283054524b95f6634f98f1.s3tc.ctex"]
 
 [params]
 

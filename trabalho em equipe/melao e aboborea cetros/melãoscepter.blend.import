@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://kmw5b2mk3mjs"
-path="res://.godot/imported/veio e coisa redonda.blend-9ff299fc81512424df6e02fbdb2bddb1.scn"
+uid="uid://d22ywx3bxhfi6"
+path="res://.godot/imported/melãoscepter.blend-74f056e6a20938f852961e62d703339a.scn"
 
 [deps]
 
-source_file="res://trabalho em equipe/veio e coisa redonda.blend"
-dest_files=["res://.godot/imported/veio e coisa redonda.blend-9ff299fc81512424df6e02fbdb2bddb1.scn"]
+source_file="res://trabalho em equipe/melao e aboborea cetros/melãoscepter.blend"
+dest_files=["res://.godot/imported/melãoscepter.blend-74f056e6a20938f852961e62d703339a.scn"]
 
 [params]
 

@@ -23,6 +23,14 @@ window/size/viewport_height=400
 window/stretch/mode="viewport"
 window/vsync/vsync_mode=0
 
+[editor]
+
+movie_writer/mix_rate=8000
+movie_writer/video_quality=0.5
+movie_writer/ogv/audio_quality=-0.1
+movie_writer/movie_file="C:/Users/User/Desktop/Godot/Games/boat-murder/Videos/video.avi"
+movie_writer/disable_vsync=true
+
 [global_group]
 
 groupDwarves="toda entidade q é um anão, incluindo os players"

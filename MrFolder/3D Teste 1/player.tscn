@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://c32dqg7aqyd3b"]
+
+[ext_resource type="Script" uid="uid://c21dbysnaelnc" path="res://MrFolder/3D Teste 1/player.gd" id="1_c1dkm"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_7ac6e"]
+radius = 0.4
+height = 1.5
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_qfnt3"]
+radius = 0.4
+height = 1.5
+radial_segments = 6
+rings = 6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_c1dkm"]
+resource_local_to_scene = true
+albedo_color = Color(0, 0.34492156, 0.5957707, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_c1dkm"]
+radius = 0.45
+height = 0.4
+radial_segments = 8
+rings = 4
+is_hemisphere = true
+
+[sub_resource type="SphereMesh" id="SphereMesh_6ydka"]
+radius = 0.4
+height = 0.75
+radial_segments = 4
+rings = 4
+is_hemisphere = true
+
+[sub_resource type="Gradient" id="Gradient_c1dkm"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.18811882, 0.27227724)
+colors = PackedColorArray(0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_peng0"]
+gradient = SubResource("Gradient_c1dkm")
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(1, 1)
+metadata/_snap_enabled = true
+
+[node name="Player" type="CharacterBody3D" unique_id=1851225385]
+script = ExtResource("1_c1dkm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1454068377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+shape = SubResource("CapsuleShape3D_7ac6e")
+
+[node name="body" type="MeshInstance3D" parent="." unique_id=1288077859]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
+mesh = SubResource("CapsuleMesh_qfnt3")
+
+[node name="hat" type="MeshInstance3D" parent="body" unique_id=1306614539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+material_override = SubResource("StandardMaterial3D_c1dkm")
+mesh = SubResource("SphereMesh_c1dkm")
+
+[node name="hatFlap" type="MeshInstance3D" parent="body/hat" unique_id=1636409749]
+transform = Transform3D(1.9106854e-16, 4.371139e-08, -1, 0.1, -4.371139e-08, 0, -4.371139e-09, -1, -4.371139e-08, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_c1dkm")
+mesh = SubResource("SphereMesh_6ydka")
+
+[node name="eye1" type="Sprite3D" parent="body" unique_id=691851474]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0.15, 0.25, -0.5)
+double_sided = false
+texture_filter = 0
+texture = SubResource("GradientTexture2D_peng0")
+
+[node name="eye2" type="Sprite3D" parent="body" unique_id=575801917]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -0.15, 0.25, -0.5)
+double_sided = false
+texture_filter = 0
+texture = SubResource("GradientTexture2D_peng0")
+
+[node name="View" type="RemoteTransform3D" parent="." unique_id=1657272449]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+
+[node name="Camera3D" type="Camera3D" parent="View" unique_id=1039754733]
